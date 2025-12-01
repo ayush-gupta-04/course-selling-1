@@ -1,0 +1,25 @@
+{
+  "name": "courseselling",
+  "version": "1.0.0",
+  "description": "Same as the last assignment but you need to use jwts for authentication.\r We have introduced the signgin endpoints for both users and admins.\r For this one, in every authenticated requests, you need to send the jwt in headers (Authorization : \"Bearer <actual token>\").\r You need to use mongodb to store all the data persistently.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/bcrypt": "^5.0.2",
+    "@types/node": "^20.14.9",
+    "bcrypt": "^5.1.1",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.4.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/jsonwebtoken": "^9.0.6"
+  }
+}
